@@ -5,8 +5,10 @@
 ## SPLASH PAGE
 ![Screenshot 2023-06-13 at 10 47 00](https://github.com/JENLIU2023/Spotify-clone/assets/123348326/98c4aab2-bdc0-4697-bde4-32559feba4af)
 ## CREATE PLAYLISTS
-<img width="550" alt="Screenshot 2023-06-13 at 15 19 37" src="https://github.com/JENLIU2023/Spotify-clone/assets/123348326/0a302b28-ea7f-4849-b1fa-9eb6ee0e18a2">
-## UPL
-<img width="522" alt="Screenshot 2023-06-13 at 16 07 40" src="https://github.com/JENLIU2023/Spotify-clone/assets/123348326/a70a9b5a-6920-4ffc-a1d1-de739a5c15b5">
-OAD SONGS
+<img width="550" alt="Screenshot 2023-06-13 at 15 19 37" src="https://github.com/JENLIU2023/Spotify-clone/assets/123348326/a4b9dd67-21d4-4967-9101-ff885b57d10a"> /
+## UPLOAD SONGS
+<img width="522" alt="Screenshot 2023-06-13 at 16 07 40" src="https://github.com/JENLIU2023/Spotify-clone/assets/123348326/fd1d8b93-76d1-49c3-adbe-eab189b95112">
+
+
+
 
