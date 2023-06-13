@@ -1,2 +1,2 @@
-# SIGN IN
-![45B45EA2-ED0D-4428-B436-74F03BB8C4E1_1_201_a](https://github.com/JENLIU2023/Spotify-clone/assets/123348326/d46772a8-e7e0-4474-a386-6bb3aeeee9a1)
+## SIGN IN
+![Screenshot 2023-06-13 at 10 44 08](https://github.com/JENLIU2023/Spotify-clone/assets/123348326/186bb00e-95c1-4d6c-b4a8-e9a8b789d599)
