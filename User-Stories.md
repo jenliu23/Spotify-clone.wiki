@@ -53,21 +53,54 @@
   * When I'm on the `/playlists` page:
     * I can view the five most recently created playlists.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in _or_ logged out user, I want to be able to view a specific playlist and its associated songs.
+  * When I'm on the `/playlists/:id` page:
+    * I can view the content of the playlist, as well as the associated songs.
 
-### Updating FauxTweets
+### Updating Playlists
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I want to be able to edit my Playlists by clicking an Edit button associated with the Playlist anywhere that Playlist appears.
+  * When I'm on the `/playlists`, `/playlists/:id`, or `/users/:id/playlists` pages:
+    * I can click "Edit" to make permanent changes to Playlists I have posted.
+      * So that I can fix any errors I make in my Playlists.
 
-### Deleting FauxTweets
+### Deleting Playlists
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to delete my Playlists by clicking a Delete button associated with the playlist anywhere that playlists appears.
+  * When I'm on the `/playlists`, `/playlists/:id`, or `/users/:id/playlists` pages:
+    * I can click "Delete" to permanently delete a playlist I have added.
+
+## Song
+
+### Upload
+
+* As a logged in user, I want to be able to upload new song.
+  * When I'm on the `/new-song` page:
+    * I can upload and submit new song.
+      * The newly uploaded song will be shared with other users.
+
+### View/Listen
+
+* As a logged in _or_ logged out user, I want to be able to view a selection of the songs.
+  * When I'm on the `/songs` page:
+    * I can view all songs(can only play the song when logged-in).
+
+* As a logged in _or_ logged out user, I want to be able to view a specific song.
+  * When I'm on the `/songs/:id` page:
+    * I can view the information of the song.
+
+### Update
+
+* As a logged in user, I want to be able to edit my song by clicking an Edit button associated with the song anywhere that song appears.
+  * When I'm on the `/songs`, `/songs/:id`, or `/users/:id/songs` pages:
+    * I can click "Edit" to make permanent changes to songs I have posted.
+      * So that I can fix any errors I make in my songs.
+
+### Delete
+
+* As a logged in user, I want to be able to delete my songs by clicking a Delete button.
+  * When I'm on the `/songs`, `/songs/:id`, or `/users/:id/songs` pages:
+    * I can click "Delete" to permanently delete a song I have uploaded.
+
+
+## Albums
