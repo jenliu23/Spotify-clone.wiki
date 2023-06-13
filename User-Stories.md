@@ -38,21 +38,20 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## FauxTweets
+## Playlists
 
-### Create FauxTweets
+### Create Playlists
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to create new Playlists.
+  * When I'm on the `/new-playlist` page:
+    * I can create and submit a new playlist.
+      * The newly created playlist will be shared with other users.
 
-### Viewing FauxTweets
+### Viewing Playlists
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in _or_ logged out user, I want to be able to view a selection of the playlists.
+  * When I'm on the `/playlists` page:
+    * I can view the five most recently created playlists.
 
 * As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
   * When I'm on the `/fauxtweets/:id` page:
